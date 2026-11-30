@@ -1,11 +1,62 @@
-<div align="center">
+# Fedora Cosmic Atomic — Boot Front-Screen Play (Fedora 45)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Full-screen interactive cosmic nine-tailed fox and twin celestial goddesses visualization designed as a boot/startup front-screen play for **Fedora 45** (Workstation, COSMIC, and **Fedora Cosmic Atomic / Silverblue**).
 
-  <h1>Built with AI Studio</h2>
+## 1. Push to GitHub (`github.com/iosumay/fedora-cosmic-atomic-boot`)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+If using AI Studio's **Save to GitHub** button, select or create your repository directly. From a local terminal:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+git init -b main
+git add .
+git commit -m "Fedora 45 Cosmic Atomic boot front-screen visualization"
+git remote add origin https://github.com/iosumay/fedora-cosmic-atomic-boot.git
+git push -u origin main
+```
 
-</div>
+Pushing to `main` automatically triggers `.github/workflows/release-fedora45.yml` to:
+- Publish the live boot front screen and CORS-enabled assets to **GitHub Pages** (`https://iosumay.github.io/fedora-cosmic-atomic-boot/`).
+- Build `fedora-cosmic-atomic-boot-installer.sh`, `fedora-cosmic-atomic-boot-dist.tar.gz`, and `codepen-export/`.
+
+## 2. Quick Install on Fedora 45
+
+```bash
+chmod +x fedora-cosmic-atomic-boot-installer.sh
+./fedora-cosmic-atomic-boot-installer.sh --fedora45-boot
+```
+
+Optional timed boot intro (auto-closes after N seconds):
+
+```bash
+./fedora-cosmic-atomic-boot-installer.sh --fedora45-boot --duration 15
+```
+
+Disable startup playback or uninstall completely:
+
+```bash
+./fedora-cosmic-atomic-boot-installer.sh --disable-boot
+./fedora-cosmic-atomic-boot-installer.sh --uninstall
+```
+
+4: ## 3. Publish on CodePen (`codepen.io/iosumay`)
+43: 
+44: Run `npm run export` (already generated in `codepen-export/`), then create a new Pen on CodePen and paste:
+45: 1. `codepen-export/codepen.html` into the **HTML** panel
+46: 2. `codepen-export/codepen.css` into the **CSS** panel
+47: 3. `codepen-export/codepen.js` into the **JS** panel
+48: 
+49: `codepen.js` defaults `window.__FCA_ASSET_BASE__` to `https://iosumay.github.io/fedora-cosmic-atomic-boot` (enable GitHub Pages in your repository Settings -> Pages -> GitHub Actions so the fox and goddess textures load over CORS cleanly).
+50: 
+51: ## 4. Google Shell Activation & Home Page Setup
+52: 
+53: To use Fedora Cosmic Atomic as your Google Cloud Shell workspace and browser home page:
+54: 
+55: ```bash
+56: chmod +x google-shell-activation.sh
+57: ./google-shell-activation.sh
+58: ```
+59: 
+60: In Google Cloud Shell:
+61: 1. Click **Web Preview** -> **Preview on port 3000**.
+62: 2. Set the resulting live URL as your browser home page or bookmark it as your personal cosmic dashboard.
+

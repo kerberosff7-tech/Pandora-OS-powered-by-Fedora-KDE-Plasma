@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#020306"/>
+  <circle cx="64" cy="64" r="52" stroke="url(#cosmicRing)" stroke-width="2.5" opacity="0.75"/>
+  <path d="M35 30L50 54L64 49L78 54L93 30L89 67L64 98L39 67L35 30Z" fill="url(#foxGrad)" stroke="#BAE6FD" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M51 66L57 70L53 73L51 66Z" fill="#020306"/>
+  <path d="M77 66L71 70L75 73L77 66Z" fill="#020306"/>
+  <path d="M60 81L64 85L68 81H60Z" fill="#FDE047"/>
+  <circle cx="24" cy="34" r="2.5" fill="#7DD3FC"/>
+  <circle cx="104" cy="40" r="2" fill="#FDE047"/>
+  <circle cx="96" cy="96" r="2.5" fill="#7DD3FC"/>
+  <defs>
+    <linearGradient id="cosmicRing" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="foxGrad" x1="35" y1="30" x2="93" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DD3FC"/>
+      <stop offset="0.55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+</svg>

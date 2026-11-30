@@ -1,0 +1,8 @@
+{
+  "name": "Remix AgentAI — Dancing Squid Interactive Studio",
+  "description": "Bioluminescent crimson interactive studio featuring a real-time procedural dancing squid and mouse-reactive particle canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
