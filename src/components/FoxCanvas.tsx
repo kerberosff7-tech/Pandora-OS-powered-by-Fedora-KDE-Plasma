@@ -1854,20 +1854,20 @@ export function FoxCanvas() {
       const goddess2H = Math.min(height * 0.91, (width * 0.49) / g2Aspect) * rightDepthFactor;
       const goddess2W = goddess2H * g2Aspect;
 
-      const rightBreath = 1 + morphT * Math.sin(elapsed * 2.1 + 1.4) * 0.014 * motionFactor;
-      const rightTilt = morphT * Math.sin(elapsed * 1.25 + 1.8) * 0.022 * motionFactor;
+      const rightBreath = 1 + morphT * Math.sin(elapsed * 1.5 + 1.4) * 0.003 * motionFactor;
+      const rightTilt = morphT * Math.sin(elapsed * 0.9 + 1.8) * 0.004 * motionFactor;
 
       const rightBaseX = fox.x + (width * 0.75 - fox.x) * morphT;
       const rightBaseY = fox.y + (height * 0.485 - fox.y) * morphT;
 
       const rightCenterX =
         rightBaseX +
-        morphT * (Math.sin(elapsed * 1.1 + 1.6) * 5 * motionFactor - normMouseX * 4);
+        morphT * (Math.sin(elapsed * 0.8 + 1.6) * 0.8 * motionFactor - normMouseX * 1.5);
       const rightCenterY =
         rightBaseY +
         morphT *
-          ((Math.sin(elapsed * 1.75 + 1.2) * 7 + Math.cos(elapsed * 0.85 + 1.2) * 2.5) * motionFactor -
-            normMouseY * 3);
+          ((Math.sin(elapsed * 1.1 + 1.2) * 1.0 + Math.cos(elapsed * 0.5 + 1.2) * 0.4) * motionFactor -
+            normMouseY * 1.0);
 
       const isGoddessCollision = morphT >= 0.5 && Boolean(goddess2Layer);
 
